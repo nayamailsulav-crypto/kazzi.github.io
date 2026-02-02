@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kazi Store | Gadgets</title>
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background:#0f172a;
+      color:#e5e7eb;
+    }
+    header{
+      background:#020617;
+      padding:20px;
+      text-align:center;
+    }
+    header h1{
+      color:#38bdf8;
+      margin-bottom:5px;
+    }
+    nav a{
+      color:#e5e7eb;
+      margin:0 10px;
+      text-decoration:none;
+      font-size:14px;
+    }
+    nav a:hover{color:#38bdf8;}
+    .hero{
+      padding:70px 20px;
+      text-align:center;
+    }
+    .hero h2{font-size:34px;margin-bottom:15px;}
+    .hero p{max-width:600px;margin:auto;color:#cbd5f5;}
+    .products{
+      max-width:1000px;
+      margin:auto;
+      padding:40px 20px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+    }
+    .card{
+      background:#020617;
+      padding:20px;
+      border-radius:8px;
+      text-align:center;
+    }
+    .price{color:#38bdf8;font-weight:bold;}
+    footer{
+      background:#020617;
+      padding:20px;
+      text-align:center;
+      font-size:13px;
+      color:#94a3b8;
+    }
+    button{
+      margin-top:15px;
+      padding:10px 20px;
+      border:none;
+      background:#38bdf8;
+      border-radius:5px;
+      cursor:pointer;
+      font-weight:bold;
+    }
+    button:hover{background:#0ea5e9;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Kazi Store</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Best Gadgets at Best Price</h2>
+  <p>Trusted gadget reselling store. Fast response, quality products, and fair pricing.</p>
+  <button onclick="alert('Message us on WhatsApp / Instagram')">Order Now</button>
+</section>
+
+<section id="products" class="products">
+  <div class="card">
+    <h3>Wireless Earbuds</h3>
+    <p>Clear sound and long battery life.</p>
+    <p class="price">Rs. 2,500</p>
+  </div>
+  <div class="card">
+    <h3>Smart Watch</h3>
+    <p>Fitness tracking and sleek design.</p>
+    <p class="price">Rs. 3,800</p>
+  </div>
+  <div class="card">
+    <h3>Power Bank</h3>
+    <p>Fast charging, 20,000mAh.</p>
+    <p class="price">Rs. 2,000</p>
+  </div>
+</section>
+
+<footer id="contact">
+  <p>Contact: kazi@email.com | Nepal</p>
+  <p>© 2026 Kazi Store</p>
+</footer>
+
+</body>
+</html>
